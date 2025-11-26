@@ -1,7 +1,5 @@
 # AI-Powered-Proposal-Contract-Generator
 
-# AI-Powered Proposal & Contract Generator
-
 A comprehensive Python application that leverages Google's Gemini AI to automatically generate professional business documents including project proposals, service contracts, scope of work documents, and terms & conditions. Perfect for freelancers, consultants, and small businesses looking to streamline their client documentation process.
 
 
