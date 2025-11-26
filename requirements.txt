@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+sqlalchemy
+psycopg2-binary
+passlib
+python-jose
+python-dotenv
+requests
+qrcode
+Pillow
+cryptography
+pyjwt
+nfcpy
+uvicorn
